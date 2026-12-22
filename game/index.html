@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THIRTEENTH HOUR — escape by rewinding the room</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; background:#0b0914; color:#f2e6c8; font-family:Georgia,'Times New Roman',serif; }
+  body { min-height:100vh; display:flex; flex-direction:column; align-items:center; }
+  header { width:min(1280px,100vw); display:flex; align-items:center; gap:10px; padding:10px 14px 8px; flex-wrap:wrap; }
+  h1 { font-size:22px; letter-spacing:3px; margin:0 8px 0 0; color:#ffe9b8; font-weight:700; }
+  h1 small { display:block; font-size:12.5px; letter-spacing:.4px; color:rgba(242,230,200,.65); font-weight:400; margin-top:2px; }
+  .spacer { flex:1; }
+  button { font-family:inherit; font-size:15px; font-weight:700; color:#ffe9b8; background:rgba(255,233,184,.08);
+    border:1.5px solid rgba(232,200,114,.65); border-radius:999px; padding:8px 16px; cursor:pointer; }
+  button:hover { background:rgba(255,233,184,.2); }
+  button:active { transform:translateY(1px); }
+  button.primary { background:#e8c872; color:#2c1e08; }
+  #wrap { width:min(1280px,100vw); padding:0 8px 8px; }
+  canvas { width:100%; height:auto; display:block; border-radius:14px; box-shadow:0 18px 60px rgba(0,0,0,.65); touch-action:manipulation; cursor:pointer; }
+  footer { width:min(1280px,100vw); padding:2px 14px 16px; font-size:14px; color:rgba(242,230,200,.6); line-height:1.5; }
+  footer b { color:#ffe9b8; }
+</style>
+</head>
+<body>
+<header>
+  <h1>THIRTEENTH HOUR<small>Every lock you open rewinds the room one hour. Escape backwards, into dawn.</small></h1>
+  <div class="spacer"></div>
+  <button id="btn-map" class="primary">🗝 Campaign · 60 rooms</button>
+  <button id="btn-daily">☾ Daily room</button>
+  <button id="btn-rush">⏳ Rush 10:00</button>
+  <button id="btn-hint">✦ Hint</button>
+  <button id="btn-journal">✎ Journal</button>
+  <button id="btn-sound">♪ Sound</button>
+</header>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<footer>
+  <b>How to play:</b> click objects in the one room to examine them. Three locks bar the door —
+  a brass padlock, a keypad safe, and a symbol dial. Each lock you open winds the great clock
+  <b>back one hour</b>: the candle regrows, the plant unblooms, and a new clue appears that only
+  exists in that earlier hour. Read the room across time. Keyboard: digits on the keypad,
+  <b>H</b> hint, <b>J</b> journal, <b>Esc</b> close. Works with mouse or touch, fully offline.
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
